@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+    <h1><i class="fa-solid fa-circle-user"></i> Registration Form</h1>
+
+    <form onsubmit="register(event)">
+
+        <label>Name</label>
+        <div class="input">
+            <i class="fa-regular fa-user"></i>
+            <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+
+        <label>Email</label>
+        <div class="input">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <label>Password</label>
+        <div class="input">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="password" placeholder="Enter password" required>
+        </div>
+
+        <label>Confirm Password</label>
+        <div class="input">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="confirm" placeholder="Confirm password" required>
+        </div>
+
+        <label>Phone Number</label>
+        <div class="input">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" id="phone" placeholder="Enter phone number" required>
+        </div>
+
+        <label>Gender</label>
+        <div class="input">
+            <i class="fa-regular fa-user"></i>
+            <select id="gender">
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+            <i class="fa-solid fa-chevron-down arrow"></i>
+        </div>
+
+        <button type="submit">
+            <i class="fa-solid fa-user-plus"></i> Register
+        </button>
+
+        <p>Already have an account? <a href="#">Login</a></p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
